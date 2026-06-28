@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <h1 id="name">Rafii.dev</h1>
+      <ul class="container-links">
+        <li>
+          <a href="#home" class="item-link">Home</a>
+        </li>
+        <li>
+          <a href="#projects" class="item-link">Projects</a>
+        </li>
+        <li>
+          <a href="#contact" class="item-link">Contact</a>
+        </li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="content" id="home">
+        <p class="text">
+          Halo nama saya Rafi. Saya Merupakan Seorang Web Developer. Saya juga memiliki keahlian di bahasa pemrograman Python.
+        </p>
+        <a href="#projects">
+          <button class="project-button">Lihat Project</button>
+        </a>
+      </section>
+
+      <section class="projects-section" id="projects">
+        <h2>Project Saya</h2>
+        <div class="grid-projects">
+          <div class="card">
+            <h3>Project Python</h3>
+            <p>Membuat Expense Tracker sederhana.</p>
+          </div>
+
+          <div class="card">
+            <h3>Web Portfolio</h3>
+            <p>Membuat Website Portfolio berisi project sendiri.</p>
+          </div>
+
+          <div class="card">
+            <h3>Web Game</h3>
+            <p>Membuat Website Game sederhana.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <h2>Hubungi Saya</h2>
+        <form class="contact-form">
+          <input
+            type="text"
+            placeholder="Nama Anda"
+            class="text-input"
+            id="input-nama"
+            required
+          />
+          <input
+            type="email"
+            placeholder="Email Anda"
+            class="text-input"
+            id="input-email"
+            required
+          />
+          <textarea
+            placeholder="Pesan Anda..."
+            class="text-input"
+            id="input-pesan"
+            rows="5"
+            required
+          ></textarea>
+          <button type="submit" class="submit-button">
+            Kirim Pesan
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
